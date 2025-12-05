@@ -1,0 +1,10 @@
+# Node Modules (never push)
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+
+# Logs
+*.log
+logs
