@@ -1,5 +1,5 @@
 import Attendance from "../models/Attendance.js";
-import { io } from "../server.js"; // correct single import
+import { io } from "../index.js"; // correct single import
 
 // 🟢 Student marks attendance
 export const markAttendance = async (req, res) => {

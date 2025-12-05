@@ -11,7 +11,7 @@ import logger from "./middleware/logger.js";
 import userRoutes from "./routes/userRoutes.js";
 import attendanceRoutes from "./routes/attendanceRoutes.js";
 
-// ----- CONFIG -----
+// ----- CONFIG ---weew--
 dotenv.config();
 connectDB();
 
